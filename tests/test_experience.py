@@ -33,7 +33,7 @@ class ExperienceTests(unittest.TestCase):
                             "preserve original evidence", "at most three columns",
                             "save/restore tasks report actual action status", "at most two heading levels",
                             "do not repeat installation/demo", "FACT, MANAGEMENT, MARKET, MODEL",
-                            "persisted seen flag", "Paid/private"):
+                            "persisted seen flag", "Do not auto-route to a paid/product Skill"):
             self.assertIn(requirement, policy)
 
     def test_replacement_preserves_custom_body_and_is_idempotent(self):

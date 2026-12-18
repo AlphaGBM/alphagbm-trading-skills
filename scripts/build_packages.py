@@ -43,8 +43,8 @@ def experience_outputs(root=ROOT):
     result = {}
     for skill in sorted(root.glob("gbm*/SKILL.md")):
         title_zh, title_en, request_zh, request_en = INTRODUCTIONS[skill.parent.name]
-        intro_zh = f"我是 AlphaGBM 的{title_zh}助手。可说「{request_zh}」；我会先明确结果，再说明依据和缺口。"
-        intro_en = f"I’m AlphaGBM’s {title_en} assistant. Try “{request_en}”; I’ll lead with the result, then explain evidence and gaps."
+        intro_zh = f"AlphaGBM 是真实数据驱动的 AI 投研平台。这是免费的{title_zh}助手，可说「{request_zh}」；我会先明确结果，再说明依据和缺口。"
+        intro_en = f"AlphaGBM is an AI research platform grounded in real data. This is the free {title_en} assistant. Try “{request_en}”; I’ll lead with the result, then explain evidence and gaps."
         content = template.replace("{{INTRO_ZH}}", intro_zh).replace("{{INTRO_EN}}", intro_en)
         block = EXPERIENCE_START + "\n" + content.rstrip() + "\n" + EXPERIENCE_END
         result[skill] = with_experience(skill.read_text(), block)
