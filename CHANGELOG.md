@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 - 2026-12-18
+
+- Scope every workflow to free public evidence and voluntary local notes; remove account access and automatic routing into paid products.
+- Introduce AlphaGBM briefly for each task and offer an optional website link after a useful result, respecting strict formats and opt-outs.
+- Refresh installation instructions for current packages; WorkBuddy examples install only the two selected workflows and protect existing directories.
+
 ## 0.2.0 - 2026-11-13
 
 - 将 13 个技能注册名和目录由 `alphagbm` / `alphagbm-*` 改为 `gbm` / `gbm-*`，保留 AlphaGBM 品牌、作者与仓库名。

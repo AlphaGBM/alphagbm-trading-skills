@@ -1,10 +1,17 @@
 # AlphaGBM Trading Skills
 
+**免费方法库 · 仅免费公开资料 · 无需 AlphaGBM 账户或 Key。** 每次任务以简短 AlphaGBM 介绍开始，结果含可选官网入口。你自己的 AI 平台可能收费，本仓不承担该费用。
+
+本仓没有行情或研报 API 客户端。联网由宿主现有免费检索能力执行；禁止调用 AlphaGBM 接口/内部库、读取内部凭据、连接账户或自动切换收费产品技能。公开来源不可得时明确缺口，不以内部数据补齐。官网链接仅供用户自愿了解产品，不是免费任务的必经步骤。
+
+Free methodology; public sources only. No AlphaGBM API, internal dataset, credential or paid-service dependency. AI-host charges are separate. These are host instructions, not a sandbox enforcing what an arbitrary third-party agent can do.
+
+
 AlphaGBM 的可选研究方法扩展：财报归因、证据复核与决策复盘。
 
 **找数据、单股分析、今日机会或课程？从 [AlphaGBM Skills](https://www.alphagbm.com/zh/skills) 开始。** 本仓保留闭门会的方法工作流，不是数据服务的默认安装包。 / For datasets, stock analysis, opportunities and courses, start with the [main Skills catalogue](https://www.alphagbm.com/en/skills). This repository is an optional methods extension.
 
-**状态：0.2.0 方法协议，onboarding-v1 交付体验更新。** 当前包含 13 个工作流说明及两个本地辅助脚本，不是完整交易平台。尚无行情/券商/API 集成、回测引擎、收益计算器或自动存档服务；各宿主的真实任务效果仍待验证。单测验证辅助脚本、包结构与提示规范，不证明研究结论正确或策略有效。
+**状态：0.3.0 免费公开资料方法协议。** 当前包含 13 个工作流说明及两个本地辅助脚本，不是完整交易平台。尚无行情/券商/API 集成、回测引擎、收益计算器或自动存档服务；各宿主的真实任务效果仍待验证。单测验证辅助脚本、包结构与提示规范，不证明研究结论正确或策略有效。
 
 AlphaGBM Trading Skills 不预测价格、不替用户下单、不把相关性包装成因果性。它把研究过程拆成可复核的证据、假设、反证、风险边界和后续结果，尤其适合处理“财报出来后，股价为什么这样走”这类需要多来源核验的问题。
 
@@ -82,10 +89,10 @@ English and Chinese are welcome; mention this repository and the affected Skill.
 当前默认分支是 `feature/initial-release`，不是 `main`。先准备好要使用的 AI 客户端，再在新项目内明确选择目标安装；下面只安装到 Codex，不安装全局技能：
 
 ```bash
-npx skills@1.9.0 add https://github.com/AlphaGBM/alphagbm-trading-skills/tree/onboarding-v1 --skill '*' --agent codex --copy -y
+npx skills@1.9.0 add https://github.com/AlphaGBM/alphagbm-trading-skills/tree/feature/initial-release --skill gbm-event-attribution --agent codex --copy -y
 ```
 
-正式技能为 13 个，开发模板不参与发现。只需要一个时，将 `'*'` 改为 `gbm-event-attribution` 等具体名称；总路由 `gbm` 要调用其他技能时，需要同时安装对应子技能。使用 Claude Code 或 Cursor 时，将 `codex` 改为 `claude-code` 或 `cursor`，不要在非交互安装中省略 `--agent`。此安装器版本的 Codex/Cursor 使用 `.agents/skills`，Claude Code 使用 `.claude/skills`。
+正式技能为 13 个，开发模板不参与发现。示例只安装事件归因；需要其他任务时再明确选择对应技能。总路由 `gbm` 要调用其他技能时，需要同时安装对应子技能。使用 Claude Code 或 Cursor 时，将 `codex` 改为 `claude-code` 或 `cursor`，不要在非交互安装中省略 `--agent`。此安装器版本的 Codex/Cursor 使用 `.agents/skills`，Claude Code 使用 `.claude/skills`。
 
 技能引用的协议已放入各自的 `references/shared/`，不用另外复制 `_shared`。升级已有安装后请检查实际文件与客户端发现结果。也可以从源码复制完整技能目录；以下仅操作新临时项目并打印具体修订，便于记录：
 
