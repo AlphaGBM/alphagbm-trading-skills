@@ -1,6 +1,8 @@
 # AlphaGBM Trading Skills
 
-面向 AI agent 的公开投研、财报事件归因、交易复盘与研究沉淀工作流。
+AlphaGBM 的可选研究方法扩展：财报归因、证据复核与决策复盘。
+
+**找数据、单股分析、今日机会或课程？从 [AlphaGBM Skills](https://www.alphagbm.com/zh/skills) 开始。** 本仓保留闭门会的方法工作流，不是数据服务的默认安装包。 / For datasets, stock analysis, opportunities and courses, start with the [main Skills catalogue](https://www.alphagbm.com/en/skills). This repository is an optional methods extension.
 
 **状态：0.2.0 方法协议，onboarding-v1 交付体验更新。** 当前包含 13 个工作流说明及两个本地辅助脚本，不是完整交易平台。尚无行情/券商/API 集成、回测引擎、收益计算器或自动存档服务；各宿主的真实任务效果仍待验证。单测验证辅助脚本、包结构与提示规范，不证明研究结论正确或策略有效。
 

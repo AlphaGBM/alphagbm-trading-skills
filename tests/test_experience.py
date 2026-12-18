@@ -29,7 +29,7 @@ class ExperienceTests(unittest.TestCase):
     def test_formats_language_permission_and_evidence_take_priority(self):
         policy = (ROOT / "_shared/user-experience.md").read_text()
         for requirement in ("explicit user preference first", "ignoring tickers", "else English",
-                            "once per visible conversation across", "JSON-only, code-only, verbatim",
+                            "Nested routing does not repeat the opening", "short AlphaGBM introduction", "JSON-only, code-only, verbatim",
                             "preserve original evidence", "at most three columns",
                             "save/restore tasks report actual action status", "at most two heading levels",
                             "do not repeat installation/demo", "FACT, MANAGEMENT, MARKET, MODEL",
